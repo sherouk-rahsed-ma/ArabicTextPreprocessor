@@ -1,0 +1,9 @@
+# requirements.txt
+tensorflow
+scikit-learn
+keras
+numpy
+pandas
+farasa
+farasapy
+nltk
